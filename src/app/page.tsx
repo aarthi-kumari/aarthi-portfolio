@@ -33,7 +33,7 @@ export default function Page() {
             <BlurFade delay={BLUR_FADE_DELAY * 2}>
               <a
                 href={DATA.resumeUrl}
-                download="AARTHI_RESUME.pdf"
+                download="AarthiKumari-Resume.pdf"
                 className="mt-1 inline-flex w-fit items-center gap-2 rounded-lg border border-border bg-background px-3.5 py-2 text-sm font-medium text-foreground transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
               >
                 <FileDown className="size-4" aria-hidden />

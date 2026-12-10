@@ -20,17 +20,17 @@ export const DATA = {
   location: "Hyderabad, India",
   locationLink: "https://maps.google.com/?q=Hyderabad",
   description:
-    "Computer Science undergraduate specializing in AI & Machine Learning. Passionate about building scalable backend systems, developer tools, and intelligent applications.",
+    "Final-year Computer Science (AI & ML) student. I build backend systems, developer tools and AI apps, and I contribute to open source.",
 
   summary:
-    `With hands-on experience building full-stack and backend systems in Java, Python, and TypeScript, I bring a strong DSA foundation, having solved 280+ problems on LeetCode, to everything I build.
+    `I work mostly in Java, Python and TypeScript, and most of what I build is backend-heavy with AI somewhere in the middle.
 
-I build developer tools, AI-driven applications, and scalable backend systems. Recent work includes an AI workflow automation SaaS, a real-time AI meeting assistant, and an AI-powered invoicing platform for GST/IRN compliance, each designed and built end-to-end, solo.
+I built Nodebase, a workflow automation SaaS where each run executes as background jobs so one failed step doesn't take down the whole run. I built TalkTrack, a meeting assistant that transcribes the call and writes decisions and action items while people are still talking. I also built an invoicing platform around India's GST and e-invoice (IRN) rules. I designed and built all three end to end on my own. I'm also an active contributor to Linea, an open-source platform for running AI agents.
 
-I'm drawn to the intersection of AI and developer tooling, where solid engineering meets products people actually want to use.`,
+I'm most interested in work where AI meets developer tooling, and I'm looking for Software Development, Full-Stack and AI/ML internships or entry-level roles.`,
 
-  avatarUrl: "/Aarthi-pic.png",
-  resumeUrl: "/AARTHI_RESUME.pdf",
+  avatarUrl: "/Aarthi_photo.jpeg",
+  resumeUrl: "/AarthiKumari-Resumee.pdf",
 
   skills: [
     { name: "Java", icon: Java },
@@ -57,7 +57,7 @@ I'm drawn to the intersection of AI and developer tooling, where solid engineeri
     { href: "/", icon: HomeIcon, label: "Home" },
     { href: "/blog", icon: NotebookIcon, label: "Blog" },
     {
-      href: "/AARTHI_RESUME.pdf",
+      href: "/AarthiKumari-Resumee.pdf",
       icon: FileTextIcon,
       label: "Resume",
       download: true,
@@ -206,8 +206,13 @@ I'm drawn to the intersection of AI and developer tooling, where solid engineeri
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "",
-      images: [],
+      image: "/projects/talktrack-1.png",
+      images: [
+        "/projects/talktrack-1.png",
+        "/projects/talktrack-2.png",
+        "/projects/talktrack-3.png",
+        "/projects/talktrack-4.png",
+      ],
       video: "",
     },
   ],
