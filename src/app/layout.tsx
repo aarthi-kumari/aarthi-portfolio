@@ -6,6 +6,8 @@ import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { FlickeringGrid } from "@/components/magicui/flickering-grid";
+
 const geist = Geist({
   subsets: ["latin"],
   variable: "--font-sans",
@@ -60,7 +62,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <body
         className={cn(
           "min-h-screen bg-background font-sans antialiased relative",
@@ -70,7 +72,18 @@ export default function RootLayout({
       >
         <ThemeProvider attribute="class" defaultTheme="light">
           <TooltipProvider delayDuration={0}>
-            <div className="relative z-10 mx-auto w-full max-w-4xl px-5 py-12 pb-32 sm:px-6 sm:py-16">
+            <div className="absolute inset-0 top-0 left-0 right-0 h-25 overflow-hidden z-0">
+              <FlickeringGrid
+                className="h-full w-full"
+                squareSize={2}
+                gridGap={2}
+                style={{
+                  maskImage: "linear-gradient(to bottom, black, transparent)",
+                  WebkitMaskImage: "linear-gradient(to bottom, black, transparent)",
+                }}
+              />
+            </div>
+            <div className="relative z-10 mx-auto w-full max-w-3xl px-6 py-12 pb-24 sm:py-24">
               {children}
             </div>
             <Navbar />
